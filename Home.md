@@ -8,6 +8,7 @@ Use AlarmThing to connect your DSC alarm system to SmartThings!
 * Arduino MEGA
 * Arduino RS232 shield
 * Arduino SmartThings shield
+
 ### Hardware Setup
 Connect the IT-100 interface to the communication and power lines of the DSC alarm panel (AUX+/AUX- for power and GRN/YEL for data).
 ![IT-100 wiring](https://github.com/obycode/DSCAlarmSmartThings/raw/master/Photos/IMG_4805.JPG)
